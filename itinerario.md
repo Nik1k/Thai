@@ -9,9 +9,9 @@
 | # | Tappa | Notti | Date (notti) |
 |---|-------|:-----:|--------------|
 | 1 | Bangkok | 3 | 14, 15, 16 mar |
-| 2 | Khao Sok | 2 | 17, 18 mar |
-| 3 | Krabi (Ao Nang & Railay) | 5 | 19 → 23 mar |
-| 4 | Koh Lanta | 2 | 24, 25 mar |
+| 2 | Khao Sok (villaggio + palafitta sul lago) | 2 | 17, 18 mar |
+| 3 | Krabi (Ao Nang & Railay) | 4 | 19 → 22 mar |
+| 4 | Koh Lanta | 3 | 23, 24, 25 mar |
 | 5 | Bangkok | 1 | 26 mar |
 
 **Bangkok → Khao Sok → Krabi → Koh Lanta → Bangkok**
@@ -56,60 +56,70 @@
 
 ### 📅 Mercoledì 17 marzo — Volo per la giungla
 
-- ✈️ Volo low-cost al mattino **Bangkok Don Mueang (DMK) → Surat Thani (URT)** (~25–40 €).
-- 🚐 Bus/minivan fino al villaggio di Khao Sok (~2 h).
-- 🛖 Check-in in bungalow nel verde, passeggiata leggera e cena locale.
+- ✈️ Volo low-cost al mattino **Bangkok Don Mueang (DMK) → Surat Thani (URT)** (~25–40 €). Dalla zona Phaya Thai a DMK: ~45 min di Grab, partite con margine.
+- 🚐 Minivan dall'aeroporto fino al villaggio di Khao Sok (~2 h; si prenota insieme al volo o su 12Go).
+- 🛖 Check-in in bungalow nel verde, lasciate lì lo zaino grande per domani.
+- 🥾 Pomeriggio: breve trekking lungo il fiume (sentiero dell'ingresso del parco) o tubing sul fiume Sok.
 - 🌙 *Facoltativo:* night safari serale.
 
-### 📅 Giovedì 18 marzo — Lago Cheow Lan
+### 📅 Giovedì 18 marzo — Lago Cheow Lan con notte in palafitta ⭐
 
-- 🚤 Escursione giornaliera in barca (oppure notte in **palafitta galleggiante**).
-- Faraglioni calcarei sull'acqua smeraldo, grotte, tuffi e kayak dalle case galleggianti.
+- 🚐 Partenza verso le **08:00** per il molo di Ratchaprapha (~1 h) con un **tour di 2 giorni / 1 notte** (pranzo, cena, colazione e attività incluse).
+- 🚤 Giro in longtail tra i faraglioni calcarei, trekking a una grotta (es. **Coral Cave** o **Nam Talu**), kayak e tuffi direttamente dalla palafitta.
+- 🌌 Notte sul lago: silenzio totale, cielo stellato e, all'alba, la nebbia sull'acqua con i richiami dei gibboni. È uno dei momenti migliori del viaggio.
+- 🎒 Portate solo uno zainetto: il bagaglio grande resta al bungalow o all'agenzia.
+
+> In alternativa, escursione giornaliera sul lago e seconda notte al villaggio (più economico, ma si perde la parte migliore).
 
 ---
 
 ## Parte 3 · Krabi (Ao Nang & Railay) — Mare attivo e adrenalina
 
-### 📅 Venerdì 19 marzo — Trasferimento ad Ao Nang
+### 📅 Venerdì 19 marzo — Alba sul lago, poi Ao Nang
 
-- 🚐 Minivan/bus **Khao Sok → Ao Nang** (~3 h).
-- 🌅 Tramonto in spiaggia e cena all'**Ao Nang Landmark Night Market**.
+- 🌅 Safari in barca all'alba sul lago, colazione e rientro al villaggio verso le 12:00.
+- 🚐 Minivan **Khao Sok → Ao Nang** nel primo pomeriggio (~3 h).
+- 🍢 Cena all'**Ao Nang Landmark Night Market**.
 
 ### 📅 Sabato 20 marzo — Railay Beach (e arrampicata)
 
-- 🛶 Longtail boat condivisa per **Railay** (~2,70 € a tratta).
-- 🏝️ Scogliere di **Phra Nang Cave** e punti panoramici.
+- 🛶 Longtail boat condivisa per **Railay** (~2,70 € a tratta). Andate presto: alle 9 c'è ancora poca gente.
+- 🏝️ **Phra Nang Beach** e la grotta, **Railay Viewpoint** e la laguna (sentiero ripido con corde: solo con scarpe adatte, niente infradito).
 - 🧗 *Opzionale:* mezza giornata di arrampicata con guida (~30–40 €).
+- 🌅 Tramonto a **Railay West**, poi ultima longtail per Ao Nang (verso le 18:00, controllate l'orario).
 
-### 📅 Domenica 21 marzo — Kayak & Tiger Cave Temple
+### 📅 Domenica 21 marzo — Tiger Cave all'alba & kayak
 
-- 🛶 **Mattina:** kayak ad **Ao Thalane** tra mangrovie e canyon (~15–25 €).
-- 🐯 **Pomeriggio:** 1.260 gradini del **Tiger Cave Temple (Wat Tham Sua)** — gratis ma tosto — con vista al tramonto.
+- 🐯 **Alba:** 1.260 gradini del **Tiger Cave Temple (Wat Tham Sua)** — gratis ma tosto. Partite alle 06:00 (Grab ~30 min): fresco, luce bellissima e pochi turisti. Scimmie dispettose: niente cibo in vista.
+- 🛶 **Pomeriggio:** kayak ad **Ao Thalane** tra mangrovie e canyon calcarei (~15–25 €). I tour del pomeriggio dipendono dalla marea, chiedete all'agenzia.
+- 💆 Sera: massaggio thai meritato.
 
-### 📅 Lunedì 22 marzo — Tour in Quad (ATV)
+### 📅 Lunedì 22 marzo — Tour delle isole
 
-- 🏍️ Escursione guidata off-road di 1–2 h nella giungla (~35–50 €).
-- 🏖️ Pomeriggio libero in spiaggia o massaggio thai.
-
-### 📅 Martedì 23 marzo — Tour delle 4 Isole
-
-- 🚤 Longtail boat tra **Poda**, **Chicken Island**, **Tup Island** (+ Phra Nang): snorkeling e tuffi.
+- 🚤 **Hong Islands** in speedboat o longtail: laguna interna, spiagge bianche, snorkeling. Meno affollato del classico tour delle 4 isole e senza doppioni con Railay.
+- 🔁 *Alternativa:* **4 Isole** (Poda, Chicken, Tup) partendo presto, prima dei gruppi.
+- 💵 Il biglietto del parco marino (300–400 THB) spesso non è incluso: tenete i contanti.
 
 ---
 
-## Parte 4 · Koh Lanta — Natura, relax e beach bar
+## Parte 4 · Koh Lanta — Mare, natura e relax
 
-### 📅 Mercoledì 24 marzo — Trasferimento a Koh Lanta
+### 📅 Martedì 23 marzo — Trasferimento a Koh Lanta
 
-- ⛴️ Traghetto/minivan **Krabi → Koh Lanta** (~2 h).
+- ⛴️ Traghetto diretto **Ao Nang → Koh Lanta** (~2 h, parte in tarda mattinata in alta stagione) o minivan.
 - 🏨 Sistemazione zona **Long Beach** o **Klong Nin**.
 - 🌅 Pomeriggio in spiaggia e tramonto con i piedi nella sabbia.
 
-### 📅 Giovedì 25 marzo — Parco Nazionale, kayak & relax
+### 📅 Mercoledì 24 marzo — Koh Rok & Koh Haa ⭐
 
-- 🛵 **Mattina (a scelta):**
-  - scooter al **Parco Nazionale di Mu Ko Lanta** — sentiero nella giungla fino al faro (~5–6 €), **oppure**
-  - kayak tra le mangrovie di **Thung Yee Pheng**.
+- 🤿 Tour in speedboat di una giornata a **Koh Rok** (acqua cristallina, varani sulla spiaggia) e **Koh Haa**. È lo **snorkeling migliore** di tutto il viaggio.
+- 💵 Biglietto del parco marino in contanti, spesso escluso dal prezzo.
+- 🍹 Sera: cena sul mare a **Klong Nin**.
+
+### 📅 Giovedì 25 marzo — Parco Nazionale, Old Town & beach bar
+
+- 🛵 **Mattina:** **Parco Nazionale di Mu Ko Lanta**, sentiero nella giungla fino al faro (~5–6 €). In scooter solo con patente internazionale, altrimenti tuk-tuk o auto con autista.
+- 🏘️ Sulla via del ritorno: **Lanta Old Town**, il villaggio di palafitte sul lato est.
 - 🏖️ **Pomeriggio:** relax al mare (o lezione drop-in di Muay Thai / Yoga).
 - 🔥 **Sera:** musica live e fire show nei beach bar di **Long Beach / Klong Khong**.
 
@@ -119,15 +129,16 @@
 
 ### 📅 Venerdì 26 marzo — Ritorno a Bangkok
 
-- 🚐 Traghetto/minivan verso l'**aeroporto di Krabi (KBV)** e volo pomeridiano per Bangkok.
+- 🚐 Minivan **Koh Lanta → aeroporto di Krabi (KBV)** (2,5–3 h): prenotate un volo **non prima delle 14:00**.
+- ✈️ Se possibile, scegliete un volo che atterri a **Suvarnabhumi (BKK)**, cioè all'aeroporto da cui ripartirete (Thai Airways, Bangkok Airways, Thai AirAsia su alcune tratte). Se atterrate a Don Mueang, Grab fino all'hotel.
 - 🏨 Camera vicino all'Airport Rail Link (zona **Phaya Thai** o **Makkasan**).
-- 🛍️ Ultima cena thai e spesa di snack/souvenir al 7-Eleven.
+- 🛍️ Ultima cena thai e spesa di snack/souvenir al 7-Eleven, oppure una serata al mercato notturno **Jodd Fairs** (Rama 9).
 
 ### 📅 Sabato 27 marzo — Partenza
 *Volo ore 12:15*
 
 - ☕ Colazione veloce.
-- 🚆 Partenza per l'aeroporto alle **08:30 – 08:45** con l'Airport Rail Link (25–30 min, < 1,50 €, zero traffico).
+- 🚆 Partenza per l'aeroporto **entro le 08:00** con l'Airport Rail Link (25–30 min, < 1,50 €, zero traffico).
 
 ---
 
@@ -136,26 +147,59 @@
 ### 🔴 Alta priorità
 
 1. **Domenica 14: giorno d'arrivo molto carico.** Dopo il volo notturno da Venezia (probabilmente con scalo), andare dritti al Channel 7 è fattibile ma stancante, e un ritardo del volo di 2–3 h basta a farvi perdere gli incontri. Prenotate una guesthouse che vi faccia lasciare i bagagli dalla mattina e dormite un po' in aereo.
-2. **Guesthouse a Bangkok: dove?** Lo stadio (Mo Chit) è a nord, i templi e Chinatown sono a sud-ovest. Una zona di mezzo ben collegata da BTS/MRT (es. **Phaya Thai / Ratchathewi**, sull'Airport Rail Link) semplifica sia l'arrivo sia gli spostamenti di lunedì e martedì.
-3. **Volo di rientro del 27 alle 12:15:** per un volo intercontinentale, partire alle 08:30–08:45 vi fa arrivare a BKK verso le 09:15, cioè ~3 h prima. È il minimo; con file al check-in e ai controlli di marzo meglio **partire entro le 08:00**.
-4. **Patente internazionale per lo scooter (Koh Lanta) e il quad.** Senza patente internazionale (e patente moto/A) rischiate multe ai posti di blocco e, soprattutto, **l'assicurazione di viaggio non copre gli incidenti**. Verificate la polizza o usate tuk-tuk / tour organizzati.
+2. **Patente internazionale per lo scooter.** Senza patente internazionale (e patente A) rischiate multe ai posti di blocco e, soprattutto, **l'assicurazione di viaggio non copre gli incidenti**. Si richiede in Motorizzazione, con un po' d'anticipo.
+3. **Prenotazioni da fare presto:** palafitta sul lago Cheow Lan, voli interni e guesthouse di Bangkok. A marzo è ancora alta stagione.
+4. **Volo internazionale del 27:** l'uscita alle 08:00 lascia ~3,5 h. Non ritardate.
 
-### 🟡 Da verificare / migliorare
+### 🟡 Da verificare
 
-5. **Mercato galleggiante perso:** con il calendario 2027 Khlong Lat Mayom (solo weekend) non è più compatibile. Se ci tenete molto, l'unica alternativa è invertire: domenica 14 mercato, lunedì Bangkok classica, e rinunciare alla Muay Thai di Channel 7 (sostituibile con una serata a pagamento al **Rajadamnern** o al **Lumpinee**, 1.500–2.500 THB).
-6. **Channel 7:** orari, dress code e gratuità per gli stranieri cambiano ogni tanto — **ricontrollate pochi giorni prima** (gruppi/recensioni recenti).
-7. **Tiger Cave Temple al tramonto:** 1.260 gradini ripidi con 33–35 °C; scendere dopo il tramonto significa farlo **al buio** (portate una torcia) e con le scimmie dispettose (niente cibo/borse aperte). Alternativa più furba: salita **all'alba** e kayak nel pomeriggio.
-8. **Squilibrio Krabi (5 notti) vs Koh Lanta (2 notti).** Il giorno del quad è il più "debole" e costoso. Valutate **4 notti a Krabi + 3 a Koh Lanta**, così su Lanta avete anche un giorno per il **tour di Koh Rok / 4 isole di Lanta** (snorkeling molto migliore di quello di Krabi).
-9. **Doppioni Phra Nang/Railay:** il tour delle 4 isole passa spesso da Phra Nang, che avete già visto il 20. Scegliete un tour che la salti o optate per **Hong Islands**.
-10. **Khao Sok – notte sul lago:** se scegliete la palafitta galleggiante, la seconda notte non sarà al villaggio. Le rafthouse si **prenotano in anticipo**, e conviene arrivarci già dalla mattina del 18 (partenza dal villaggio verso le 08:00, ~1 h fino al molo di Ratchaprapha).
-11. **Rientro 26: Lanta → aeroporto Krabi** richiede 2,5–3 h (minivan + traghetto/ponte). Prendete un volo **non prima delle 14:00**. Controllate anche **in quale aeroporto atterrate**: i low-cost vanno spesso a **Don Mueang (DMK)**, lontano dall'Airport Rail Link; in quel caso conviene dormire vicino a Suvarnabhumi oppure mettere in conto la SRT Red Line + cambi.
-12. **Bagagli sui voli low-cost** (DMK→URT e KBV→BKK/DMK): il bagaglio in stiva è spesso a pagamento e il bagaglio a mano limitato a 7 kg. Includetelo nel budget.
-13. **Caldo di marzo:** è il periodo **più caldo dell'anno** (35 °C+ e umidità). Concentrate le attività fisiche (Ayutthaya in bici, Tiger Cave, trekking a Lanta) nelle **prime ore del mattino**; crema solare reef-safe e tanta acqua.
-14. **Mancano voci di budget:** alloggi, cibo e trasferimenti principali non sono stimati. Utile aggiungere una tabella costi per avere un totale.
+5. **Channel 7:** orari, dress code e gratuità per gli stranieri cambiano ogni tanto: **ricontrollate pochi giorni prima** (gruppi/recensioni recenti).
+6. **Mercato galleggiante:** Khlong Lat Mayom è aperto solo nel weekend e l'unica domenica è occupata dalla Muay Thai. Se ci tenete di più, invertite e vedete la Muay Thai a pagamento al **Rajadamnern** o al **Lumpinee** (1.500–2.500 THB).
+7. **Mare mosso:** le gite a Koh Rok e Hong si annullano con mare agitato (raro a marzo). Tenete il giorno del Parco Nazionale come "jolly" da scambiare.
+8. **Bagagli sui voli low-cost** (DMK→URT e KBV→BKK): il bagaglio in stiva è spesso a pagamento e il bagaglio a mano limitato a 7 kg.
+9. **Caldo di marzo:** è il periodo **più caldo dell'anno** (35 °C+ e umidità). Attività fisiche nelle **prime ore del mattino**, crema solare reef-safe e tanta acqua.
 
-### ✅ Punti forti
+---
+
+## 🧳 Consigli pratici
+
+### Documenti e ingresso
+- 📝 **Thailand Digital Arrival Card (TDAC):** obbligatoria, da compilare online **nei 3 giorni prima dell'arrivo** (gratuita: diffidate dei siti a pagamento).
+- 🛂 Passaporto con almeno 6 mesi di validità. Gli italiani entrano senza visto per turismo: controllate su Viaggiare Sicuri le regole aggiornate prima di partire.
+- 🏥 **Assicurazione sanitaria di viaggio** obbligatoria nei fatti: gli ospedali privati thai sono ottimi ma cari. Assicuratevi che copra anche scooter e snorkeling.
+
+### Soldi
+- 💳 Ogni prelievo ai bancomat thai costa **~220 THB di commissione** fissa: prelevate poche volte e importi grandi, meglio con **Revolut/Wise**.
+- 💵 Contanti per mercati, longtail, biglietti dei parchi e tuk-tuk. Carta per hotel, 7-Eleven e catene.
+- 🚫 Quando il POS chiede se pagare in euro o in baht, scegliete sempre **baht**.
+
+### Spostamenti e telefono
+- 📱 **eSIM** (AIS, True, Airalo) attivata prima di partire: avrete internet appena atterrati.
+- 🚗 **Grab** e **Bolt** per i taxi: prezzo fisso, niente trattative.
+- 🎫 **12Go** per prenotare minivan e traghetti in un'unica app.
+
+### Salute
+- 🦟 Repellente forte (dengue presente), soprattutto a Khao Sok e la sera.
+- 💧 Solo acqua in bottiglia; il ghiaccio nei locali è industriale e sicuro.
+- 🤢 Pastiglie per il mal di mare: i speedboat per Koh Rok e Hong saltano parecchio.
+- 🌫️ A marzo Bangkok può avere **smog alto (PM2.5)**: controllate l'app IQAir, eventualmente mascherina FFP2.
+
+### Cosa portare
+- 🎒 **Dry bag** per le gite in barca, **scarpette da scoglio**, maschera da snorkeling personale (quelle dei tour sono spesso pessime).
+- 👕 Un cambio "da tempio": spalle e ginocchia coperte, più l'outfit per il Channel 7.
+- 🔌 Le prese thai accettano quasi sempre le spine italiane a due poli; per le Schuko serve un adattatore.
+
+### Galateo
+- 👑 Mai criticare o scherzare sulla **famiglia reale**: è reato.
+- 🦶 Mai toccare la testa delle persone o puntare i piedi verso Buddha o i monaci; scarpe sempre tolte nei templi e nelle case.
+- 🙏 Il saluto è il **wai** (mani giunte); sorridete e non alzate la voce, anche nelle trattative.
+
+---
+
+## ✅ Punti forti
 
 - Ritmo vario: città, storia, giungla, mare attivo e relax finale.
 - Ottime scelte "da locali" (Or Tor Kor, Channel 7, treno per Ayutthaya).
+- La notte sul lago Cheow Lan e la gita a Koh Rok sono due esperienze di altissimo livello.
 - Ultima notte vicino all'Airport Rail Link: scelta intelligente.
-- Marzo è alta stagione secca sul Mar delle Andamane: mare calmo e traghetti regolari.
+- Marzo è alta stagione secca sul Mare delle Andamane: mare calmo e traghetti regolari.
